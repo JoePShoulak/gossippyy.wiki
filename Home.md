@@ -1,44 +1,38 @@
-Welcome to the gossippyy wiki!
+# Welcome to the gossippyy wiki!
 
+## Here is the schema information. 
 
-```
-Users
--- | --
-id | int primary
-first_name | string
-last_name | string
-email | string
-password | string
+### Users
+| key | value |
+| -- | -- |
+| id | int primary |
+| first_name | string |
+| last_name | string |
+| email | string |
+| password | string |
 
-*/ img_url | string
-friend_id | array of ints, foreign keys
-*/
+To add:
+| key | value |
+| -- | -- |
+| img_url | string | 
+| friend_id | array of ints, foreign keys |
 
+### Posts  
+| key | value |
+| -- | -- |
+| id | int primary |
+| content | text |
+| user_id | int fk |
+| timestamps | true |
 
-Posts  
--- | --
-id | int primary
-content | text
-user_id | int fk
-
-timestamps: true
-// created_at
-// updated_at
-
-
-Comments 
--- | --  
-id | int primary
-content | text
-post_id | int fk
-user_id | int fk
-
-timestamps: true
-// created_at
-// updated_at
-
-```
-
+Com### ments 
+| key | value |
+| -- | -- |
+| id | int primary |
+| content | text |
+| post_id | int fk |
+| user_id | int fk |
+| timestamps | true |
 
 
 
