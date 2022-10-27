@@ -4,31 +4,38 @@ Welcome to the gossippyy wiki!
 ```
 Users
 -- | --
-ID | int primary
-First Name | string
-Last Name | string
-Email | string
-Hashed password | string
-img url | string
-FriendIDs | array of ints, foreign keys
+id | int primary
+first_name | string
+last_name | string
+email | string
+password | string
+
+*/ img_url | string
+friend_id | array of ints, foreign keys
+*/
 
 
-
-Posts |  
+Posts  
 -- | --
-ID | int primary
-User Id | Int foreign key
-body | string
-date posted | date
-  
+id | int primary
+content | text
+user_id | int fk
 
-Comments |  
-ID | int primary
-User Id | Int foreign key
-Post ID | int foreign key
-body | string
-date posted | date
+timestamps: true
+// created_at
+// updated_at
 
+
+Comments 
+-- | --  
+id | int primary
+content | text
+post_id | int fk
+user_id | int fk
+
+timestamps: true
+// created_at
+// updated_at
 
 ```
 
