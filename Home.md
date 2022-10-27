@@ -25,7 +25,7 @@ To add:
 | user_id | int fk |
 | timestamps | true |
 
-Com### ments 
+### Comments 
 | key | value |
 | -- | -- |
 | id | int primary |
