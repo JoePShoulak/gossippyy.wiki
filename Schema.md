@@ -31,3 +31,5 @@ To add:
 | post_id | int fk |
 | user_id | int fk |
 | timestamps | true |
+
+## Relationships
